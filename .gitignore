@@ -11,3 +11,7 @@ build/
 # IDE
 .vscode/
 .idea/
+
+# Godot エディタ生成物
+.godot/
+*.import
