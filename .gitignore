@@ -5,6 +5,9 @@ build/
 *.elf
 *.hex
 
+# PC セーブデータ（生成対象外）
+saves/
+
 # macOS
 .DS_Store
 
